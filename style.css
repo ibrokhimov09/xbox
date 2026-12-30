@@ -214,3 +214,191 @@ footer{
     justify-content: space-around;
     gap: 600px;
 }
+@media (max-width: 768px) {
+    body {
+        display: block;
+        margin: 0;
+        overflow-x: hidden;
+    }
+    header, nav, .section, .section2, .section3, footer {
+        width: 100%;
+        max-width: 100%;
+    }
+    header {
+        height: auto;
+        min-height: 360px;
+        background-position: center top;
+    }
+    nav {
+        flex-wrap: wrap;
+        justify-content: space-between;
+        gap: 8px;
+        padding: 8px 12px;
+    }
+    nav ul {
+        flex-wrap: wrap;
+        gap: 8px;
+        padding: 0;
+        justify-content: center;
+        width: 100%;
+    }
+    ul {
+        gap: 8px;
+    }
+    .srch {
+        width: 100%;
+        max-width: 160px;
+    }
+    .kattadiv {
+        margin-left: 0;
+        gap: 20px;
+        justify-items: center;
+        text-align: center;
+        padding: 20px 12px;
+    }
+    .h {
+        margin-top: 140px;
+        font-size: 28px;
+    }
+    .hh {
+        font-size: 22px;
+    }
+    .btn, .btn1 {
+        width: auto;
+        min-width: 120px;
+        font-size: 14px;
+    }
+    .section {
+        height: auto;
+        padding: 20px 0;
+    }
+    .bbb {
+        justify-items: center;
+        text-align: center;
+    }
+    .ximg {
+        margin-left: 0;
+        margin-top: 16px;
+        max-width: 90%;
+        height: auto;
+    }
+    .kichikdiv1 {
+        flex-direction: column;
+        align-items: center;
+        gap: 16px;
+        padding: 0 12px;
+    }
+    .box {
+        width: 100%;
+        max-width: 320px;
+        height: auto;
+        padding-bottom: 16px;
+    }
+    .box img {
+        max-width: 100%;
+        height: auto;
+    }
+    .xbtn {
+        width: 90%;
+        max-width: 278px;
+        margin-left: 0;
+    }
+    .mixer {
+        margin-left: 0;
+        margin-top: 16px;
+        max-width: 100%;
+        height: auto;
+    }
+    .h41, .h42 {
+        margin-top: 16px;
+    }
+    .section2 {
+        height: auto;
+        padding: 20px 0;
+        background-position: center;
+    }
+    .hhh {
+        padding-top: 20px;
+        font-size: 24px;
+    }
+    .kichikdiv2 {
+        flex-direction: column;
+        align-items: center;
+        gap: 16px;
+        margin-top: 20px;
+        padding: 0 12px;
+    }
+    .box2 {
+        width: 100%;
+        max-width: 320px;
+        height: auto;
+        padding-bottom: 16px;
+    }
+    .box2 img {
+        max-width: 100%;
+        height: auto;
+    }
+    .image {
+        width: 100%;
+        max-width: 318px;
+    }
+    .xbtn2, .xbtn22 {
+        width: 90%;
+        max-width: 278px;
+        margin-left: 0;
+        margin-top: 16px;
+    }
+    .store {
+        margin-top: 24px;
+    }
+    .section3 {
+        height: auto;
+        min-height: 260px;
+        background-position: center;
+    }
+    .ptegs {
+        margin-left: 0;
+        padding: 40px 16px;
+        text-align: center;
+    }
+    .ptegs h1 {
+        font-size: 24px;
+    }
+    .ptegs2 {
+        display: flex;
+        flex-direction: column;
+        gap: 10px;
+        align-items: center;
+    }
+    .btn3, .btn4 {
+        width: 90%;
+        max-width: 280px;
+    }
+    footer {
+        padding: 20px 0;
+    }
+    .harflar {
+        flex-direction: column;
+        gap: 20px;
+        align-items: center;
+        text-align: center;
+    }
+    .hr {
+        width: 90%;
+    }
+    .eee {
+        flex-direction: column;
+        gap: 8px;
+        text-align: center;
+    }
+    img {
+        max-width: 100%;
+        height: auto;
+    }
+}
+
+@media (max-width: 768px) {
+    *, *::before, *::after {
+        box-sizing: border-box;
+    }
+}
